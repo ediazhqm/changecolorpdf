@@ -1,4 +1,8 @@
 import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
 import streamlit as st
 from pdf_color_converter import COLOR_PRESETS, convert_pdf_bytes, hex_to_rgb
 
